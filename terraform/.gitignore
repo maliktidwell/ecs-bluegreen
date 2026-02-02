@@ -1,0 +1,60 @@
+
+---
+
+# ✅ .gitignore (Terraform + AWS + Mac + Docker Safe)
+
+Create a file in the root of your repo called:
+
+### `.gitignore`
+
+Paste this:
+
+```gitignore
+# ============================
+# Terraform
+# ============================
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfstate.*
+terraform.tfvars
+crash.log
+
+# Terraform lock info (keep this)
+!terraform.lock.hcl
+
+# ============================
+# AWS / Secrets
+# ============================
+*.pem
+*.key
+*.env
+config.json
+
+# ============================
+# MacOS Files
+# ============================
+.DS_Store
+
+# ============================
+# VS Code
+# ============================
+.vscode/
+
+# ============================
+# Python (if used later)
+# ============================
+__pycache__/
+*.pyc
+.venv/
+
+# ============================
+# Logs
+# ============================
+*.log
+
+# ============================
+# Docker
+# ============================
+*.tar
+appspec.json
